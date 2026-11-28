@@ -25,11 +25,11 @@ let d = '135f969c-2fe5-4cda-b5da-3705554f4082',
   f = '2027-01-18T15:00:00+05:30',
   m = Date.parse(f),
   g = {
-    title: 'Wedding — Bikram & Rashmi',
+    title: 'Wedding — Rashmi & Bikram',
     start: new Date(f),
     end: new Date('2027-01-18T21:00:00+05:30'),
     location: 'Alphonsa Road, near Woodland Apartment, opposite Vivekananda Statue, Siliguri, West Bengal',
-    details: 'The wedding of Bikram & Rashmi. Monday, 18 January 2027, 3 PM onwards. Map: https://www.google.com/maps/search/?api=1&query=Woodland+Park%2C+Alphonsa+Road%2C+Siliguri%2C+West+Bengal',
+    details: 'The wedding of Rashmi & Bikram. Monday, 18 January 2027, 3 PM onwards. Map: https://www.google.com/maps/search/?api=1&query=Woodland+Park%2C+Alphonsa+Road%2C+Siliguri%2C+West+Bengal',
     uid: `${d}-main@velora-invitations.vercel.app`,
   },
   u = '#4a3a2e',
@@ -883,7 +883,7 @@ function ai({ onBegin: a, onDone: e }) {
                     letterSpacing: '.04em',
                   },
                   children: [
-                    'B',
+                    'R',
                     (0, n.jsx)('span', {
                       style: {
                         fontStyle: 'italic',
@@ -894,7 +894,7 @@ function ai({ onBegin: a, onDone: e }) {
                       },
                       children: '&',
                     }),
-                    'R',
+                    'B',
                   ],
                 }),
                 (0, n.jsx)('div', {
@@ -1454,7 +1454,7 @@ function ad() {
       if (null === t) return void p('Please let us know if you can attend.')
       ;(p(''), c('sending'))
       try {
-        let msg = `Hello! This is ${a.trim()}. ${t ? `I will be attending (${r} ${1 === r ? 'guest' : 'guests'}).` : 'Sorry, I will not be able to attend.'} - Bikram & Rashmi's wedding`
+        let msg = `Hello! This is ${a.trim()}. ${t ? `I will be attending (${r} ${1 === r ? 'guest' : 'guests'}).` : 'Sorry, I will not be able to attend.'} - Rashmi & Bikram's wedding`
         ;(window.open(`https://wa.me/${RSVP_WHATSAPP}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener'), c('done'))
       } catch {
         ;(p('Network error — please check your connection and try again.'), c('idle'))
@@ -1845,12 +1845,12 @@ function af({ delay: a }) {
           letterSpacing: '.04em',
         },
         children: [
-          'B',
+          'R',
           (0, n.jsx)('span', {
             style: { fontStyle: 'italic', fontSize: '.55em', color: b, margin: '0 .22em' },
             children: '&',
           }),
-          'R',
+          'B',
         ],
       }),
     ],
@@ -2001,9 +2001,9 @@ export default function () {
                     children: 'Together with their family',
                   }),
                   (0, n.jsx)('div', { style: { height: w(3) } }),
-                  (0, n.jsx)(H, { text: 'Bikram', size: 7.2, delay: 2.5 }),
+                  (0, n.jsx)(H, { text: 'Rashmi', size: 7.2, delay: 2.5 }),
                   (0, n.jsx)(X, { size: 9, delay: 3.2, style: { margin: `${w(0.2)} 0` }, children: 'and' }),
-                  (0, n.jsx)(H, { text: 'Rashmi', size: 7.2, delay: 3.6 }),
+                  (0, n.jsx)(H, { text: 'Bikram', size: 7.2, delay: 3.6 }),
                   (0, n.jsx)('div', { style: { height: w(3.4) } }),
                   (0, n.jsxs)(B, {
                     size: 2.6,
@@ -2054,7 +2054,7 @@ export default function () {
                               style: { ...$(0.5), marginTop: w(2.6) },
                               children: (0, n.jsx)(c.AddToCalendar, {
                                 event: g,
-                                fileName: 'bikram-rashmi-wedding',
+                                fileName: 'rashmi-bikram-wedding',
                                 accent: x,
                                 color: x,
                                 bg: 'rgba(250,244,235,.7)',
@@ -2091,8 +2091,8 @@ export default function () {
                   (0, n.jsx)(X, { size: 8.8, delay: 0.5, children: 'Blessings and Love' }),
                   (0, n.jsx)(G, { w: 16, delay: 1.6, gap: 2.8 }),
                   [
-                    ['Groom’s Parents', 'Sri Sailen & Smt. Mina', 1.9],
-                    ['Bride’s Parents', 'Sri Deoraj & Smt. Anita', 3.6],
+                    ['Bride’s Parents', 'Sri Deoraj & Smt. Anita', 1.9],
+                    ['Groom’s Parents', 'Sri Sailen & Smt. Mina', 3.6],
                   ].map(([a, e, i], r) =>
                     (0, n.jsxs)(
                       'div',
@@ -2205,7 +2205,7 @@ export default function () {
                     ],
                   }),
                   (0, n.jsx)(G, { w: 14, delay: 1.9, gap: 3 }),
-                  (0, n.jsx)(X, { size: 7, delay: 2.2, children: 'Bikram & Rashmi' }),
+                  (0, n.jsx)(X, { size: 7, delay: 2.2, children: 'Rashmi & Bikram' }),
                   (0, n.jsx)(B, {
                     size: 2.6,
                     track: 0.46,
